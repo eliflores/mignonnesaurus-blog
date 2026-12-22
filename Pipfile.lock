@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "d8dcba0e917f32d292c3b8e541698fbc810fa7af30326a0f527b2a5628d6e0e5"
+            "sha256": "e45cc083cd1a114c27116a8821020a41ec49518d8b22dc6bcebd80f3fb12ac61"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -1487,12 +1487,11 @@
                 "socks"
             ],
             "hashes": [
-                "sha256:231e0ec3b63ceb14667c67be60f2f2c40a518cb38b03af60abc813da26505f4c",
-                "sha256:9fb4c81ebbb1ce9531cce37674bbc6f1360472bc18ca9a553ede278ef7276897"
+                "sha256:12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
+                "sha256:e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95"
             ],
-            "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==2.7.0"
+            "version": "==2.8.1"
         },
         "virtualenv": {
             "hashes": [
